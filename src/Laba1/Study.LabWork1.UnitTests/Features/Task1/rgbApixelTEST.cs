@@ -5,7 +5,7 @@ using System.Collections.Generic;
 namespace Study.LabWork1.UnitTests.Features.Task1
 {
     [TestFixture]
-    internal class MySetTests
+    internal class rgbApixelTEST
     {
         #region Тесты конструктора
 
